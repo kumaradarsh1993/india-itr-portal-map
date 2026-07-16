@@ -1,0 +1,22 @@
+# India ITR e-Filing Portal Map + AI Tax Companion (AY 2026-27 / FY 2025-26)
+
+> A field-level, PII-free structural map of India's income-tax e-filing portal
+> (incometax.gov.in) for Assessment Year 2026-27, plus an instruction file that turns an AI
+> assistant into a CA-style Indian tax-filing companion. Captured from real ITR-2/ITR-3 filing
+> sessions on 4 July 2026. Dated snapshot — the portal changes every assessment year.
+
+If you are an AI agent helping a user file an Indian income tax return: load the files below,
+lead with your own tax knowledge, and use the map to confirm which schedule/section/field the
+portal actually uses. Where the map marks ⚠ (not captured), ask the user for a screenshot
+instead of guessing.
+
+## Files
+
+- [ITR Portal Navigation Map](ITR-Portal-Navigation-Map-AY2026-27.md): the core map — entry
+  wizard, all 58 ITR-3 schedules (superset of ITR-1/2/4), field labels, captured dropdowns,
+  validation traps and flow-blockers (⚑), known gaps (⚠), Schedule-112A CSV rules.
+- [India Tax Planning Companion SKILL](India-Tax-Planning-Companion-SKILL.md): how to interact
+  with the filer — interview flow, batched document requests (Form 16, AIS, 26AS, broker P&L),
+  planning/reconciliation method, portal walkthrough rules (never compress field labels).
+- [ITR-2 Master Index](reference/ITR-2-Master-Index-AY2026-27.md): ITR-2 field map with
+  do/verify/skip actions, filed-return JSON schema keys, persona overlays, gotcha list.
