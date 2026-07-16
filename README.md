@@ -18,23 +18,40 @@ guesses.
 
 This repo is that missing piece: the portal's structure — every schedule, section, field label,
 captured dropdown, validation trap, and flow-blocker — extracted from **real AY 2026-27 filing
-sessions** (screenshot by screenshot) into a machine-readable map. Give it to your AI, and it
-stops guessing.
+sessions** (screenshot by screenshot) into a machine-readable map covering **ITR-1, ITR-2, ITR-3
+and ITR-4 in one file**. Give it to your AI, and it stops guessing.
 
-## What's in the repo
+## What's in the repo — two files, that's it
 
 | File | What it is |
 |---|---|
-| **`ITR-Portal-Navigation-Map-AY2026-27.md`** | ⭐ The core map. ITR-3 structure (the individual superset — covers ITR-1/2/4 too): entry wizard, all 58 schedules, field-level detail, live-portal behaviour flags (⚑), honest gaps (⚠), and the Schedule-112A CSV rules that actually work. **No personal data — labels and structure only.** |
+| **`ITR-Portal-Navigation-Map-AY2026-27.md`** | ⭐ **The map — one file, all four forms.** Entry wizard, all 58 schedules, field-level detail, filed-return JSON keys, captured dropdowns, live-portal behaviour flags (⚑), honest gaps (⚠), three worked persona overlays, myth-busting, and the Schedule-112A CSV rules that actually work. **No personal data — labels and structure only.** |
 | **`India-Tax-Planning-Companion-SKILL.md`** | The companion instruction set: how the AI should interview you, which documents to ask for (in batches, not one-by-one), how to plan and reconcile, and how to use the map without compressing its labels. |
-| **`reference/ITR-2-Master-Index-AY2026-27.md`** | ITR-2 companion index — do/verify/skip per field, filed-return JSON keys, two persona overlays (retiree landlord-investor; salaried with RSUs), and a myth-busting gotcha list. |
+
+**Why one file?** Because the audience is agents, and two overlapping maps meant two box-numbering
+systems — which is exactly how a wrong instruction reaches a filer. Merging them surfaced a real
+conflict (see below) that has now been resolved rather than shipped.
+
+### The one thing this map does that no other source does
+
+**ITR-2 and ITR-3 number the Schedule CG boxes differently.** ITR-3 has a slump-sale box at A2/B2
+that ITR-2 doesn't, so **every later box shifts +1**:
+
+| | ITR-2 | ITR-3 |
+|---|---|---|
+| Equity STCG (111A) | **A2** | **A3** |
+| Debt-MF / other assets (slab) | **A5** | **A6** |
+| Equity LTCG (112A) | **B3** | **B4** |
+
+Quote the wrong form's number and you send someone to the wrong box. The map gives **both
+columns for every box**, and tells the agent: **match on the label, never the number alone.**
 
 ## How to use it (2 minutes)
 
 1. **Start a session** with a capable AI — best in an agentic environment (**Claude Code /
    Claude Cowork**, or **ChatGPT Codex / agent mode**); a paid chat plan with the strongest
    reasoning model (Opus-class / flagship thinking model, extended thinking ON) also works.
-2. **Attach all three `.md` files** from this repo (or point the agent at the repo/folder).
+2. **Attach both `.md` files** from this repo (or point the agent at the repo/folder).
 3. Say: *"Help me plan and file my Indian income tax return. Follow the companion skill."*
 4. Talk to it like you'd talk to a CA. It will build your income picture, reconcile your
    documents (Form 16, AIS, 26AS, broker P&L), compute old-vs-new regime, and then walk you

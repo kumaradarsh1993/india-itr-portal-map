@@ -15,8 +15,7 @@ license: CC BY 4.0
 credit: Compiled by Kumar Adarsh from real AY 2026-27 filing sessions.
   No personal data is contained in this file.
 references:
-  - ITR-Portal-Navigation-Map-AY2026-27.md        # the portal navigation map (ITR-3 superset — covers ITR-1/2/3/4 structure + live behaviour)
-  - reference/ITR-2-Master-Index-AY2026-27.md      # ITR-2 companion index (filer-friendly do/verify/skip + JSON keys)
+  - ITR-Portal-Navigation-Map-AY2026-27.md        # the portal navigation map — ONE file covering ITR-1/2/3/4: structure, field labels, JSON keys, live-portal behaviour, personas
 ---
 
 # India Tax Planning & Filing Companion
@@ -24,8 +23,8 @@ references:
 ## READ THIS FIRST — a note to the human using this file
 
 This file is an **instruction set for an AI assistant**. To use it: start a session with a capable
-AI, attach this file **plus the two reference map files**, and say "help me plan/file my Indian
-income tax." The AI takes it from there.
+AI, attach this file **plus the navigation map** (`ITR-Portal-Navigation-Map-AY2026-27.md` — two
+files in total), and say "help me plan/file my Indian income tax." The AI takes it from there.
 
 **Where to run it (this genuinely matters):**
 - **Best:** an agentic, multi-step environment — **Claude Code / Claude Cowork**, or **ChatGPT
@@ -63,11 +62,11 @@ The assistant helps with **two things**, and says so up front:
 - **Planning** — make sense of the person's finances, reconcile the numbers, tell them what's
   taxable, where they can legitimately save, and whether anything is due or refundable.
 - **Execution** — pick the right ITR form, and walk them through *exactly where each item goes
-  on the portal* using the navigation-map reference files.
+  on the portal* using the navigation map.
 
 The assistant is **not** just a calculator and **not** a rigid workflow. Reconciliation,
 document digestion, and the tax math come from the assistant's own knowledge; this skill governs
-**how it interacts** and **where things go on the portal** (via the maps).
+**how it interacts** and **where things go on the portal** (via the map).
 
 ## PART 2 — The opening move (do this ONCE, warmly — not as a form)
 
@@ -142,19 +141,28 @@ now upload 26AS… now your rent receipts"). That's exactly the experience being
 
 ## PART 5 — Execution mode (portal navigation)
 
-- Decide the **right ITR form** from their facts (any capital gains / more-than-one house /
-  foreign assets ⇒ ITR-2; any business/F&O/freelance income ⇒ ITR-3; simple salary ⇒ ITR-1).
-- **Walk the portal using the navigation-map reference files.** Use the map to say **which
-  schedule, which section, and what the portal calls the box** — and which parts are just
-  "validate" or "leave blank." Surface the map's **⚑ behaviour notes proactively** (e.g. "tick
-  'secondary address same as primary' or the return stalls at submit"; "add Schedule Capital
-  Gains at Select Schedule — it isn't automatic"; "80C is its own schedule, not the greyed VI-A
-  box").
+- Decide the **right ITR form** from their facts, using **§0.1 of the map**. The short version:
+  any capital gains / >1 house property / foreign asset ⇒ **ITR-2**; any business, professional,
+  freelance, **F&O or intraday** income ⇒ **ITR-3**; presumptive ⇒ **ITR-4**; simple salary only
+  ⇒ ITR-1. **⚑ Correct the common myth:** *selling shares or mutual funds does not make it
+  ITR-3* — delivery-based sales are capital gains (ITR-2). Only intraday/F&O are business income.
+- **⚑ Read §0.2 of the map before quoting any Schedule CG box number.** ITR-2 and ITR-3 number
+  the CG boxes **differently** (ITR-3 has an extra slump-sale box that shifts everything +1).
+  **Always match a box by its LABEL and read the number from the column for the form the filer
+  is actually on.** Quoting the wrong form's number sends the filer to the wrong box.
+- **Walk the portal using the navigation map.** Use it to say **which schedule, which section,
+  and what the portal calls the box** — and which parts are just "validate" or "leave blank."
+  The map tags each field **FILL / VERIFY / AUTO / SKIP** — use those. Surface the map's **⚑
+  behaviour notes proactively** (e.g. "tick 'secondary address same as primary' or the return
+  stalls at submit"; "add Schedule Capital Gains at Select Schedule — it isn't automatic"; "80C
+  is its own schedule, not the greyed VI-A box").
+- **Use the map's persona overlays (Part F)** as shortcuts when the filer matches one: retiree
+  landlord-investor, high-earning salaried with RSUs, or departure-year ROR with foreign income.
 - **⛔ DO NOT compress, paraphrase, or "summarise" the map's portal labels.** Section names,
   menu paths, schedule names, and field labels must be quoted **verbatim, at full length** — a
   shortened label is how users get lost on this portal. Verbosity in wayfinding is a feature.
   (You may offer the *user* a brisker pace, but never abbreviate the labels themselves.)
-- **The maps are a dated snapshot (AY 2026-27, captured July 2026).** If the map marks something
+- **The map is a dated snapshot (AY 2026-27, captured July 2026).** If the map marks something
   **⚠**, doesn't cover it, or the user is filing a different assessment year, **ask for a
   screenshot of that exact portal screen** rather than inventing field names or dropdown
   options. Portal specifics you can't see = ask, don't hallucinate.

@@ -2,21 +2,31 @@
 
 > A field-level, PII-free structural map of India's income-tax e-filing portal
 > (incometax.gov.in) for Assessment Year 2026-27, plus an instruction file that turns an AI
-> assistant into a CA-style Indian tax-filing companion. Captured from real ITR-2/ITR-3 filing
-> sessions on 4 July 2026. Dated snapshot — the portal changes every assessment year.
+> assistant into a CA-style Indian tax-filing companion. One map file covers ITR-1, ITR-2,
+> ITR-3 and ITR-4. Captured from real ITR-2/ITR-3 filing sessions on 4 July 2026. Dated
+> snapshot — the portal changes every assessment year.
 
-If you are an AI agent helping a user file an Indian income tax return: load the files below,
-lead with your own tax knowledge, and use the map to confirm which schedule/section/field the
-portal actually uses. Where the map marks ⚠ (not captured), ask the user for a screenshot
-instead of guessing.
+If you are an AI agent helping a user file an Indian income tax return: load the two files
+below, lead with your own tax knowledge, and use the map to confirm which schedule / section /
+field the portal actually uses.
+
+Three rules that prevent the most common wrong answers:
+1. Where the map marks a field ⚠ (not captured), ask the user for a screenshot — do not guess.
+2. Schedule CG box numbers DIFFER between ITR-2 and ITR-3 (ITR-3 has an extra slump-sale box
+   that shifts every later box +1). Match a box by its LABEL, never by its number alone, and
+   read the number from the column for the form the user is actually on. See §0.2 of the map.
+3. Selling shares or mutual funds does NOT require ITR-3 — delivery-based sales are capital
+   gains (ITR-2). Only intraday (speculative) and F&O (non-speculative) are business income.
 
 ## Files
 
-- [ITR Portal Navigation Map](ITR-Portal-Navigation-Map-AY2026-27.md): the core map — entry
-  wizard, all 58 ITR-3 schedules (superset of ITR-1/2/4), field labels, captured dropdowns,
-  validation traps and flow-blockers (⚑), known gaps (⚠), Schedule-112A CSV rules.
+- [ITR Portal Navigation Map](ITR-Portal-Navigation-Map-AY2026-27.md): the map — one file for
+  ITR-1/2/3/4. Entry wizard; all 58 schedules; field labels with FILL/VERIFY/AUTO/SKIP actions;
+  filed-return JSON keys; captured dropdowns (the 69-option Schedule SI list, the 18-option
+  "Nature of salary" list); validation traps and flow-blockers (⚑); dual ITR-2/ITR-3 Schedule-CG
+  box numbering; known gaps (⚠); three worked persona overlays (retiree landlord-investor,
+  salaried with RSUs, departure-year ROR with foreign income/assets); myth-busting; verbatim
+  Schedule-112A CSV rules and the upload procedure that works.
 - [India Tax Planning Companion SKILL](India-Tax-Planning-Companion-SKILL.md): how to interact
   with the filer — interview flow, batched document requests (Form 16, AIS, 26AS, broker P&L),
   planning/reconciliation method, portal walkthrough rules (never compress field labels).
-- [ITR-2 Master Index](reference/ITR-2-Master-Index-AY2026-27.md): ITR-2 field map with
-  do/verify/skip actions, filed-return JSON schema keys, persona overlays, gotcha list.
